@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NoiteCalma — teste grátis</title>
+  <style>
+    :root{
+      --bg:#0f1720; --card:#111827; --text:#e6eef6; --muted:#9aa6b2;
+      --accent:#6ee7b7;
+    }
+    html,body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#071025 0%, #071a30 100%);color:var(--text);min-height:100vh;}
+    .wrap{max-width:980px;margin:32px auto;padding:20px;}
+    .card{background:rgba(255,255,255,0.03);border-radius:12px;padding:20px;box-shadow:0 6px 24px rgba(2,6,23,0.6);}
+    h1{margin:0 0 8px;font-size:28px}
+    p.lead{color:var(--muted);margin-top:0}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:16px;margin-top:18px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#07202a;text-decoration:none;font-weight:600}
+    .audio-block{background:#071827;padding:12px;border-radius:10px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media(max-width:900px){.grid{grid-template-columns:1fr;}.card{padding:16px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>NoiteCalma — teste rápido grátis</h1>
+      <p class="lead">Responda um quiz de 2 minutos e receba uma rotina + trilha recomendada. Sem instalar nada — funciona no navegador.</p>
+
+      <div class="grid">
+        <div>
+          <h3>Como funciona</h3>
+          <ol>
+            <li>Responda o quiz (botão abaixo).</li>
+            <li>Veja recomendações personalizadas.</li>
+            <li>Aperte play na trilha e relaxe.</li>
+          </ol>
+
+          <p><a class="btn" href="#quiz" onclick="document.getElementById('quiz').scrollIntoView()">Responder o quiz grátis</a></p>
+
+          <h3>Player — trilha gratuita</h3>
+          <div class="audio-block">
+            <p style="margin:0 0 8px">Trilha: Chuva Suave</p>
+            <audio controls preload="none" style="width:100%">
+              <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_f0fae7d2c2.mp3?filename=rain-ambient-110228.mp3" type="audio/mpeg">
+              Seu navegador não suporta o player.
+            </audio>
+            <p style="margin:8px 0 0;color:var(--muted);font-size:13px">Use timer do celular para desligar em 45 min.</p>
+          </div>
+
+        </div>
+
+        <aside class="card" style="padding:12px;background:rgba(255,255,255,0.02)">
+          <h4 style="margin-top:0">Por que usar</h4>
+          <ul style="color:var(--muted);padding-left:16px">
+            <li>Funciona direto no navegador.</li>
+            <li>Privacidade: respostas só para você.</li>
+            <li>Não precisa mostrar rosto: compartilhe só tela.</li>
+          </ul>
+          <div style="margin-top:12px">
+            <a class="btn" href="#quiz" onclick="document.getElementById('quiz').scrollIntoView()">Responder o quiz grátis</a>
+          </div>
+        </aside>
+      </div>
+
+      <div id="quiz" style="margin-top:18px">
+        <h3>Quiz (Google Forms)</h3>
+        <p class="lead">Clique abaixo para abrir o questionário:</p>
+        <!-- Substitua o src abaixo pelo link de incorporação do seu Google Form -->
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfD5C1c3oExemploDeLink/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Carregando…</iframe>
+      </div>
+
+      <footer>
+        <p>Política de privacidade | Termos de uso — Dados não vendidos. Áudios royalty-free (Pixabay).</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
